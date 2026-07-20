@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <title>Hex'Stools</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div id="app">
+    <div id="titlebar">
+      <div id="brand">
+        <svg viewBox="0 0 100 100" id="hex-logo">
+          <polygon points="50,3 93,26 93,74 50,97 7,74 7,26" />
+        </svg>
+        <span>Hex'Stools</span>
+      </div>
+      <div id="folder-name"></div>
+    </div>
+
+    <div id="body">
+      <aside id="sidebar">
+        <div id="sidebar-header">
+          <span>Explorateur</span>
+          <button id="open-folder-btn" title="Ouvrir un dossier">Ouvrir dossier</button>
+        </div>
+        <div id="file-tree"></div>
+      </aside>
+
+      <main id="main">
+        <div id="tabbar"></div>
+        <div id="editor-container"></div>
+      </main>
+    </div>
+
+    <div id="statusbar">
+      <span id="status-path">Aucun fichier ouvert</span>
+      <span id="status-lang"></span>
+    </div>
+  </div>
+
+  <script src="../node_modules/monaco-editor/min/vs/loader.js"></script>
+  <script src="renderer.js"></script>
+</body>
+</html>

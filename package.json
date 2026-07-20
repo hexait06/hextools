@@ -1,0 +1,33 @@
+{
+  "name": "hexstools",
+  "version": "0.1.0",
+  "description": "Hex'Stools - editeur de code maison (base VS Code / Monaco)",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron .",
+    "dist": "electron-builder"
+  },
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "electron": "^43.1.1",
+    "electron-builder": "^25.1.8"
+  },
+  "dependencies": {
+    "monaco-editor": "^0.55.1"
+  },
+  "build": {
+    "appId": "com.hexstools.app",
+    "productName": "Hex'Stools",
+    "win": {
+      "target": "nsis"
+    },
+    "files": [
+      "main.js",
+      "preload.js",
+      "renderer/**/*",
+      "node_modules/monaco-editor/min/**/*",
+      "node_modules/monaco-editor/min-maps/**/*"
+    ]
+  }
+}
