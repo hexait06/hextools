@@ -18,70 +18,50 @@ HexTools is intended to eventually include multiple modules such as an IDE, a me
 
 ## Current Status
 
-**Version:** v0.1
+**Version:** v1
 
-This is the very first public version of HexTools.
+This is the second public version of HexTools.
 
 Currently available:
 
 * Basic Electron application
 * Monaco Editor integration
 * Initial IDE interface
+* Terminal
+* Snippets system
+* File explorer
 
 Not yet available:
 
-* File explorer
 * Project management
-* Terminal
 * Extensions
-* Snippets system
 * Media Player
 * Soundboard
 * Settings
 * Git integration
 
-At the moment, HexTools is mainly a visual and technical foundation for future development.
+At the moment, HexTools is mainly a basic IDE with minimal features.
 
 ---
 
 ## Installation
 
-Clone the repository:
-
-```bash
-git clone <repository-url>
-cd HexTools
-```
-
-Install dependencies:
-
-```bash
-npm install
-```
-
-Start the application:
-
-```bash
-npm start
-```
-
----
+Download The .exe in the releases and you are good to go
+have fun ;p
 
 ## Roadmap
 
-### v0.1
+### v1
 
 * [x] Electron setup
 * [x] Monaco Editor integration
 * [x] Basic IDE layout
-
+* [x] File explorer
+* [x] Integrated terminal
+* [x] Advanced snippets system
 ### Future Versions
-
-* [ ] File explorer
-* [ ] Project management
-* [ ] Integrated terminal
-* [ ] Advanced snippets system
 * [ ] HexPlayer (media player)
+* [ ] Project management
 * [ ] Plugin system
 * [ ] Custom themes
 * [ ] Git integration
